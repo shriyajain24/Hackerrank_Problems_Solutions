@@ -10,9 +10,15 @@ int main() {
        
     int a , b;
     
-    cin >> a >> b;
+    cout << "Enter Number 1 :";
+    cin >> a ;
+
+    cout << "Enter Number 2 :";
+    cin >> b ;
+
     
-    cout << a + b ;
+    int sum = a + b;
+    cout << "Sum is : " << sum;
     
     return 0;
 }
