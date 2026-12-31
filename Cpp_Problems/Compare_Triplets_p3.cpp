@@ -6,12 +6,12 @@ int main() {
     int a[3], b[3];
     int scoreA = 0, scoreB = 0;
 
-    cout << "Enter Alice's scores (3 integers): ";
+    cout << "Enter Alice's scores : ";
     for (int i = 0; i < 3; i++) {
         cin >> a[i];
     }
 
-    cout << "Enter the scores for Bob (3 integers): ";
+    cout << "Enter the scores for Bob : ";
     for (int i = 0; i < 3; i++) {
         cin >> b[i];
     }
